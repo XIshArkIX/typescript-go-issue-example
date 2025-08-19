@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "./first-project"
+		},
+		{
+			"path": "./second-project"
+		}
+	],
+	"settings": {
+		"typescript.experimental.useTsgo": true
+	}
+}
